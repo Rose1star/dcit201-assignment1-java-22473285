@@ -47,6 +47,7 @@ public class MoMoWallet {
            transactionCount++;
            return true;
         }
+
         public boolean transfer(MoMoWallet to, double amount, String pin){
            if ( to == null     ||    to == this){
                return false;
@@ -58,6 +59,42 @@ public class MoMoWallet {
            return true;
         }
 
+        public boolean changePin(String oldPin, String newPin) {
+            if (newPin == null || oldPin == null) {
+                return false;
+            }
+            if (!pin.equals(oldPin)) {
+                return false;
+            }
+            if (!newPin.matches("\\d{4}")) {
+                return false;
+            }
+            this.pin = newPin;
+            return true;
+        }
 
 
-}
+
+        public String getOwnerName() {
+            return ownerName;
+        }
+        public String getPhoneNumber() {
+            return phoneNumber;
+        }
+        public double getBalance() {
+            return balance;
+        }
+        public int getTransactionCount() {
+            return transactionCount;
+        }
+        public String getMaskedPhone(){
+            return phoneNumber.replaceAll("(\\d{3})\\d{4}(\\d{3})" , "$1****$2" );
+        }
+
+       @Override
+       public String toString(){
+            return String.format( "%s (%s): GHS %.2f", ownerName, getMaskedPhone(), balance );
+       }
+
+
+        }
