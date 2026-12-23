@@ -12,7 +12,7 @@ public class MoMoWallet {
                 throw new IllegalArgumentException("Invalid phone number; start with a 0 and must be 10.");
             }
             if (!pin.matches("\\d{4}")){
-                throw new IllegalArgumentException("Invalid pin; it not exactly 4 digits.");
+                throw new IllegalArgumentException("Invalid pin; it must be exactly 4 digits.");
             }
             this.ownerName = ownerName;
             this.phoneNumber = phoneNumber;
@@ -55,7 +55,7 @@ public class MoMoWallet {
            if(!withdraw(amount, pin)){
                return false;
             }
-           to.withdraw(amount, pin);
+           to.deposit(amount);
            return true;
         }
 
