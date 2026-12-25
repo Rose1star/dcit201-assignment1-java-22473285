@@ -27,11 +27,7 @@ public Taxi(String reg, double baseFare, boolean airConditioned){
     }
 
 
-    @Override
-    public final String getRegistrationNumber(){
-        return super.getRegistrationNumber();
-    }
+
 }
 
 
-}
