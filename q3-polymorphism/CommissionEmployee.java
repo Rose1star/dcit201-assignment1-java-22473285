@@ -1,14 +1,14 @@
 public class CommissionEmployee extends Employee {
     double baseSalary;
-    int totalSales;
-    double commissionRate;
     double salesTotal;
+    double commissionRate;
 
 
-    public CommissionEmployee(String name, int staffId, double monthlySalary, double baseSalary, int totalSales, double commissionRate) {
-        super(name, staffId, monthlySalary);
+
+    public CommissionEmployee(String name, int staffId, double baseSalary, double salesTotal, double commissionRate) {
+        super(name, staffId, baseSalary);
         this.baseSalary = baseSalary;
-        this.totalSales = totalSales;
+        this.salesTotal = salesTotal;
         this.commissionRate = commissionRate;
     }
 
@@ -18,7 +18,7 @@ public class CommissionEmployee extends Employee {
 
 @Override
  public double calculatePay( ){
-       return super.calculatePay() + totalSales * commissionRate;
+       return super.calculatePay() + salesTotal * commissionRate;
 }
 
 @Override
