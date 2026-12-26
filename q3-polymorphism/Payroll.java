@@ -23,9 +23,9 @@ public class Payroll {
             return h.getName() + " worked " + h.getHoursWorked() + " hours";
         }
         if (e instanceof CommissionEmployee c) {
-            return c.getName() + " sold GHS " + c.getSalesTotal() + " sold ";
+            return c.getName() + " sold GHS " + c.getSalesTotal() ;
         } else {
-            return e.getName() + " fixed amount";
+            return e.getName() + " has a fixed amount";
         }
     }
 

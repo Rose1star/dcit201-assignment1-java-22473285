@@ -13,7 +13,7 @@ public class Trotro extends Vehicle {
     }
     @Override
     public String getDetails() {
-        return super.getDetails() + " | Route" + route;
+        return super.getDetails() + " | Route " + route;
     }
 
 }

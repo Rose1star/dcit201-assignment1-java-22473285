@@ -1,6 +1,6 @@
 public class Intern extends Employee {
 
-    public Intern(String name, int  staffId, double monthlySalary) {
+    public Intern(String name, int  staffId) {
         super(name, staffId, 1200 );
 
     }

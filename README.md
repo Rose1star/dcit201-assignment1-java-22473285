@@ -135,6 +135,30 @@ java VehicleTest
 6. Payroll Class with static methods. It is a helper class that works with employees: it totals their pay, calculates bonuses and describes each person. It holds no data of its own. 
 
 
+## Answer for README
 
+1. Compile-time polymorphism is shown by the two overloaded calculateBonus() methods in Payroll. They have the same name but different parameters, so the compiler chooses which one to call from the arguments.
+   
+2. Run-time polymorphism is shown by method overriding. HourlyEmployee and CommissionEmployee override calculatePay(), while HourlyEmployee, CommissionEmployee and Intern override getRole().
+
+3. Each employee prints the correct role even though the array type is Employee[] because the array holds references to the actual subclass objects. Java chooses the version of getRole() at run time based on the object, not on the type of the array. This is called dynamic method dispatch.
+
+
+## OUTPUT
+PS C:\dcit201-assignment1-java-22473285\q3-polymorphism> java PayrollTest.java
+22 Bernard Salaried 45000.0
+22278459 Eugenia Sarfo Hourly 2200.0
+22473285 Adzika Rose Commission 2000.0
+11856902 Yvonne Adams Intern 1200.0
+
+Total payroll: GHS 50400.0
+
+10% bonus: GHS 220.0
+20% bonus: GHS 440.0
+
+Bernard has a fixed amount
+Eugenia Sarfo worked 200.0 hours
+Adzika Rose sold GHS 20000.0
+Yvonne Adams has a fixed amount
 
 
