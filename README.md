@@ -161,4 +161,8 @@ Eugenia Sarfo worked 200.0 hours
 Adzika Rose sold GHS 20000.0
 Yvonne Adams has a fixed amount
 
-
+### ABSTRACTION - STUDENT NOTIFICATION SERVICE
+## Step to Run
+1. Created an abstract class; Notification.
+2. An interface, Schedulable was created.
+3. 
