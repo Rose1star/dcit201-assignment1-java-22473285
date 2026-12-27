@@ -15,44 +15,43 @@ Link to public repository _  https://github.com/Rose1star/dcit201-assignment1-ja
 Creating 2 WALLETS.
 Wallet is created.
 
-### Validating the DEPOSIT:
+Validating the DEPOSIT:
 Valid: 
 true
 Invalid:
 false
 
-### SUCCESSFUL WITHDRAWAL :
+SUCCESSFUL WITHDRAWAL :
 true
 true
 
-### Withdrawal with INVALID PIN:
+Withdrawal with INVALID PIN:
 false
 
-### TRANSFER between 2 Wallets Successful:
+TRANSFER between 2 Wallets Successful:
 true
 
-### Insufficient BALANCE:
+Insufficient BALANCE:
 false
 
-### Daily Limit Test:
+Daily Limit Test:
 false
 
-### Change PIN
+Change PIN
 true
 
-### Invalid Phone Number:
+Invalid Phone Number:
 Test successful! _ Invalid phone number rejected.
 
-### PRINTING WALLETS:
-
+PRINTING WALLETS:
 Rose Afi (020****466): GHS 6285.00
 Bernice Naa (055****474): GHS 1467.00
 
 
 
 ### Explanation to why no setBalance() and getPin() 
-#### For setBalance(); Anyone could increase their wallet without depositing any money.
-#### For getPin(); a foreigner can access the secret pin and withdraw money or take any malicious action. 
+For setBalance(); Anyone could increase their wallet without depositing any money.
+For getPin(); a foreigner can access the secret pin and withdraw money or take any malicious action. 
 
 
 
@@ -98,15 +97,14 @@ Fare for 20km - GHS3002.25
 
 
 
-## README CHECK:
-# Error Message
+## README CHECK: Error Message
 Taxi.java:31: error: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
 public final String getRegistrationNumber(){
 ^
 overridden method is final
 1 error
 
-## Explanation:
+### Explanation:
 The method has been declared final in the parent class, Vehicle. Therefore, when a child class tries to override it (write a different version), the compiler reports an error.
 
 
@@ -165,4 +163,37 @@ Yvonne Adams has a fixed amount
 ## Step to Run
 1. Created an abstract class; Notification.
 2. An interface, Schedulable was created.
-3. 
+3. Implementation of Notification
+4. Implementation of email Notification
+5. Implementation of push Notification
+6. Development of the Notification Service
+7. Testing the application
+8. Compilation and Execution.
+
+
+### Compilation Error
+PS C:\dcit201-assignment1-java-22473285\q4-abstraction>  javac NotificationTest.java
+NotificationTest.java:6: error: Notification is abstract; cannot be instantiated
+Notification n = new Notification("0505687924", "Test");
+^
+1 error
+
+### Reason for Error
+This is because Notification is incomplete. It's marked abstract, and Java doesn't allow you to create an object from an abstract class with new.
+
+## OUTPUT
+PS C:\dcit201-assignment1-java-22473285\q4-abstraction> java NotificationTest.java
+SENDING NOTIFICATIONS
+SMS to 0505687924: Your lecture starts at 7:30 AM...(GHS 0.05).
+SMS to 0505687924: Dear University of Ghana commu...(GHS 0.1).
+Email to bvnornenyo@gmail.com: Your examination timetable is ...(GHS 0.0).
+Push to tok_56879204: You have a new announcement! (GHS 0.0).
+Failed: Invalid recipient 0505682
+
+Total Cost: GHS 0.15
+
+SCHEDULING NOTIFICATIONS
+SMS scheduled for 2027-07-13 03:00 to 0505687924
+SMS scheduled for 2027-07-13 03:00 to 0505687924
+Email scheduled for 2027-07-13 03:00 to bvnornenyo@gmail.com
+

@@ -14,5 +14,9 @@ public class PushNotification extends Notification {
         return 0.0;
     }
 
+    @Override
+    public String getChannel() {
+        return "Push";
+    }
 
 }
