@@ -197,3 +197,5 @@ SMS scheduled for 2027-07-13 03:00 to 0505687924
 SMS scheduled for 2027-07-13 03:00 to 0505687924
 Email scheduled for 2027-07-13 03:00 to bvnornenyo@gmail.com
 
+## Statement on Use of AI
+I used AI in this work to get understanding to some implementations and reasons why some things are done. The aspects of the code I encountered difficulties were explained and I wrote the code myself with no direct AI use.
